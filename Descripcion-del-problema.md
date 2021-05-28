@@ -1,0 +1,5 @@
+Se deben desarrollar dos juegos con el fin de demostrar los conocimientos adquiridos en relación con los temas de búsqueda de rutas y programación genética.
+
+Para el primer juego (BP Game) se debe desarrollar un "tablero" de futbol con dos modalidades de juego, jugador vs jugador y jugador vs IA, donde cada equipo se turnara de modo que realicen tiros hacia el área rival con el objetivo de anotar un gol y sumar un punto en el marcador del juego, el equipo que llegue antes a la cantidad de goles establecida será el ganador del juego. En el caso de este juego se debe mostrar una sugerencia de disparo durante el turno de cada jugador, se debe utilizar Pathfinding A* para las sugerencias del jugador y Backtracking para las sugerencias de la IA.
+
+Para el segundo juego (Genetic Puzzle) se debe desarrollar un algoritmo de programación genética con el fin de mostrar una simulación sobre la solución de un Puzzle.
