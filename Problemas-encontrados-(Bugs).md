@@ -1,1 +1,3 @@
-PEB
+En el juego de carros, se presento el bug de que cuando la bola cae en una de las casillas designadas como limitantes, el movimiento para completamente y el siguiente movimiento de la bola, de ser en diagonal, se hace apartir de la siguiente columna. Sin embargo, este error no afecta en lo absoluto el funcionamiento del juego y se puede seguir aplicando movimiento de balón, pedir por pathfinding y revisar por goles sin problemas. 
+
+![](https://cdn.discordapp.com/attachments/772625100896862209/848072190209425418/unknown.png)
