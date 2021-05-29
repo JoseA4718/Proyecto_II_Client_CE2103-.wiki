@@ -1,5 +1,5 @@
 ## Bactracking
-Backtracking constituye un metodo que tiene como objetivo principal resolver un problema desde un punto de vista recursivo y con un procedimiento incremental, de modo que se aprecie un avance que se logre a partir de diversos intentos, donde se descartan aquellos que no consideren un avance a la solucion y se conservan y reutilizan aquellos que conllevan a la solucion del problema.
+Backtracking constituye una estrategia que tiene como objetivo principal resolver un problema desde un punto de vista recursivo y con un procedimiento incremental, de modo que se aprecie un avance que se logre a partir de diversos intentos, donde se descartan aquellos que no consideren un avance a la solucion y se conservan y reutilizan aquellos que conllevan a la solucion del problema. Backtracking no constituye un algoritmo como tal, sino que consiste en la aplicacion de diversos algoritmos de forma recursiva, de modo que a partir de su aplicacion se logre dicha solucion incremental.
 Este fue utilizado a la hora de encontrar una solucion y establecer el procedimiento que utilizo la IA a la hora de utilizar la modalidad PvAI del BP Game y a la hora de resolver el Puzzle planteado durante el Genetic Puzzle Game.
 
 ## Pathfinding A*
